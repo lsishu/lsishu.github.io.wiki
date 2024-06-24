@@ -1,4 +1,5 @@
-Leah Sishu, LAB 1 | GEOG 328 
+Leah Sishu, LAB 1 | GEOG 328
+
 lsishu.github.io
 
 # Zeta Phi Beta Sorority, Incorporated ##
